@@ -11,8 +11,7 @@
 - Using **Databricks** and **Google Cloud** for data processing and analytics workflows
 - Using AI agents as needed to support accurate, efficient data work
 - Continuously automating repetitive processes to improve reliability and reduce manual effort
-- Experienced in turning business questions into clear, actionable insights
-- Interested in product analytics, data quality, and scalable analytics solutions
+- Experienced in turning business questions into clear, actionable insights with action points
 
 ---
 
