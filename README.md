@@ -1,42 +1,43 @@
 <h1 align="center">Hi 👋, I'm Serhii Havrylov</h1>
-<h3 align="center">Data Analyst | SQL | Product Analytics </h3>
+<h3 align="center">Data Analyst | BI & Analytics | SQL</h3>
 
 ---
 
 ### 🧠 About Me
 
-<h4>🔹 Data Analyst passionate about uncovering stories behind the data </h4>
-<h4>🔹 Have knowledge of Product Analytics</h4>
-<h4>🔹 Strong analytical mindset with hands-on projects in Python, SQL, and Excel </h4>
-<h4>🔹 Eager to grow in real-world data challenges and team collaborations</h4>
+- 1.5+ years of experience in data analytics and BI
+- Building dashboards and reports with **Power BI** and **Tableau**
+- Working with **SQL** for data analysis, transformation, and reporting
+- Using **Databricks** and AI tools such as **Claude** to accelerate analysis and data workflows
+- Experienced in turning business questions into clear, actionable insights
+- Interested in product analytics, data quality, and scalable analytics solutions
 
 ---
 
 ### 🛠️ Tech Stack
-![Pandas](https://img.shields.io/badge/-Pandas-150458?style=for-the-badge&logo=pandas)
-![Excel](https://img.shields.io/badge/-Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/-Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![PowerBI](https://img.shields.io/badge/-PowerBI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 
 ---
 
 ### 🚀 Featured Projects
 
 🛏️ **[Sleep Disorder Predictor](https://github.com/Havrylov-Serhii/sleep-disorder-project)**  
-📍 ML model deployed with FastAPI & Docker  
-🔧 `Pandas`, `Scikit-learn`, `FastAPI`, `Pydantic`, `Docker`  
-📊 End-to-end pipeline: Data cleaning → Feature Engineering → Hyperparameter Tuning → API deployment
+📍 ML model with an API and containerized deployment  
+🔧 `Pandas`, `Scikit-learn`, `FastAPI`, `Pydantic`, `Docker`
 
 🎬 **[IMDb Top 1000 Analysis](https://github.com/Havrylov-Serhii/imdb-analysis)**  
-📍 Exploratory data analysis of top-rated films  
-📊 Strong use of visualizations and data wrangling with `Matplotlib` and `Seaborn`
+📍 Exploratory analysis of the top-rated films  
+📊 Data cleaning, wrangling, and visualization with `Matplotlib` and `Seaborn`
 
 🎧 **[Spotify User Behavior](https://github.com/Havrylov-Serhii/spotify-data-analysis)**  
-📍 Insights into listening habits and behavior trends  
-🔧 Cleaned and analyzed time-based user logs
+📍 Analysis of listening habits and user behavior trends  
+🔧 Time-based data analysis and visualization
 
 ---
 
@@ -51,5 +52,5 @@
 
 ### 🌐 Contacts
 
-- 📧 Email: havrylov.serhii.a@gmail.com  
-- 💼 [LinkedIn](https://www.linkedin.com/in/serhii-havrylov)  
+- 📧 Email: havrylov.serhii.a@gmail.com
+- 💼 [LinkedIn](https://www.linkedin.com/in/serhii-havrylov)
