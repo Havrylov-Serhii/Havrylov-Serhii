@@ -8,7 +8,9 @@
 - 1.5+ years of experience in data analytics and BI
 - Building dashboards and reports with **Power BI** and **Tableau**
 - Working with **SQL** for data analysis, transformation, and reporting
-- Using **Databricks** and AI tools such as **Claude** to accelerate analysis and data workflows
+- Using **Databricks** and **Google Cloud** for data processing and analytics workflows
+- Using AI agents as needed to support accurate, efficient data work
+- Continuously automating repetitive processes to improve reliability and reduce manual effort
 - Experienced in turning business questions into clear, actionable insights
 - Interested in product analytics, data quality, and scalable analytics solutions
 
@@ -20,6 +22,7 @@
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 
