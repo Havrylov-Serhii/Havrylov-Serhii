@@ -28,9 +28,8 @@
 
 ### 🚀 Featured Projects
 
-🛏️ **[Sleep Disorder Predictor](https://github.com/Havrylov-Serhii/sleep-disorder-project)**  
-📍 ML model with an API and containerized deployment  
-🔧 `Pandas`, `Scikit-learn`, `FastAPI`, `Pydantic`, `Docker`
+🎮 **[CDPR Player Voice Dashboard](https://github.com/Havrylov-Serhii/CDPR-Player-Voice-Dashboard)**  
+📍 Ongoing project analyzing player feedback to understand what drives positive and negative reviews, including topics such as bugs and gameplay
 
 🎬 **[IMDb Top 1000 Analysis](https://github.com/Havrylov-Serhii/imdb-analysis)**  
 📍 Exploratory analysis of the top-rated films  
